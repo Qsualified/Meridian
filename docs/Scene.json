@@ -1,0 +1,112 @@
+{
+  "release": "V14",
+  "blender": "5.3.1",
+  "settings": {
+    "frame_range": [
+      1,
+      3600
+    ],
+    "fps": 60.0,
+    "pixels": [
+      1280,
+      720,
+      100
+    ],
+    "samples": 96,
+    "min_samples": 48,
+    "adaptive": true,
+    "threshold": 0.02,
+    "bounces": [
+      11,
+      9
+    ],
+    "denoiser": "OPENIMAGEDENOISE",
+    "denoising": true,
+    "denoising_gpu": false,
+    "passes": "RGB_ALBEDO_NORMAL",
+    "prefilter": "ACCURATE",
+    "film_filter": 1.81,
+    "animated_seed": false,
+    "motion_blur": true,
+    "view": "AgX"
+  },
+  "closing": {
+    "matrix": [
+      [
+        0.9635276794433594,
+        -0.007369160186499357,
+        0.26750725507736206,
+        244.00003051757812
+      ],
+      [
+        0.26760509610176086,
+        0.02131841704249382,
+        -0.9632928371429443,
+        -875.0
+      ],
+      [
+        0.0013958192430436611,
+        0.9997456073760986,
+        0.022512909024953842,
+        46.000003814697266
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "lens": 25.450000762939453,
+    "width": 36.0,
+    "exposure": -6.670000076293945,
+    "shutter": 0.5491803288459778
+  },
+  "liners": [
+    {
+      "vertices": 4482,
+      "triangles": 8960,
+      "self_intersections": 0
+    },
+    {
+      "vertices": 4482,
+      "triangles": 8960,
+      "self_intersections": 0
+    }
+  ],
+  "objects": 11079,
+  "materials": 256,
+  "meshes": 8741,
+  "vertices": 25689532,
+  "polygons": 24887314,
+  "packed": {
+    "assay.png": "7b7eeb4d12630315b3ec10c327e09405075fe40d59486029a01cf000b8b6d8c6",
+    "clouds.jpg": "fffd7f68d41b37274822150e54a6ef605af1d3ec35624d9f628c3b896bfa42ed",
+    "day.jpg": "767ee1dc6eb3802699bfccf6f264880f8acd0b80de3191cd24984fe279b07b7c",
+    "eva_readbacks.png": "34952d34ac2648adf4f9e32f27edb714ad80381bc8df513f20f2cc3bec10d936",
+    "handling.png": "ba84c819a4dc0376fb3b89867b2bd9a2612bf83dc2557195084f880fbd8085b4",
+    "Membrane.png": "679261d8a8f38d16055235c23f4d25bdc5ae1e5e455d1c439d72169ddba9b6df",
+    "Metal009_1K-JPG_Displacement.jpg": "73095592a8cf4bb983cb2bd2a3bf771492fa9d4697a547f4e3e430d4d871951f",
+    "moon_01_diff_2k.jpg": "9527d2c2abba5751c84df872514227e49f64e5041b7ee48178e5cb5da0a6b374",
+    "moon_01_nor_gl_2k.jpg": "073f01d6540b346f338dd41eaf04f2d5594fb5e90ec0fec34d6c690e0b9b219f",
+    "moon_dusted_02_diff_1k.jpg": "f7e1845ceff844ac373f2ad41b9967150cbcfbd4058af7fea9b58db8d197a00a",
+    "moon_dusted_02_nor_gl_1k.jpg": "b72d989606d60eab349d79e8e7e3479ac44e7ee8d26b5923c8502c80197cdc91",
+    "placards.png": "0000524e24369e0290a746f8f9e19ca0d2a1aedc28968224ba268ef46c032bdd",
+    "S0   /   thermal courses and offset wash": "18f1e2005de74a8a54a40f98c64f4e43634c390bdbcd49e393f850bd92254087",
+    "S1   /   thermal courses and offset wash": "4cff2f22d59fa2697c5a05e8fbd12885e6794273c508e690c06762e63fd6fafc",
+    "S2   /   thermal courses and offset wash": "c9b3bfecdfd6d589d7237eec9afafe237b488f68ce0b6f0b97362340b68348b2",
+    "service_D2.png": "28241295b2f97341723710005e5dd9275fccaf118ff4850a4cd8701506cc53b2",
+    "service_P02.png": "9528618c1164875cf86bcd49feb137acce6dfdb711eee3e5ff5de39b70f8cdcb",
+    "sole_transfer.png": "4d26ec66ec7924ec2d4f90913d32bd77e0baa85f3c13fd4637b9dd4ba4105129",
+    "SurfaceImperfections003_1K-JPG_Opacity.jpg": "ecc539355a36d35de9f4662160b8c46a0920fc30858dbd583a7f667dfb7625cd",
+    "SurfaceImperfections014_1K-JPG_Opacity.jpg": "94b7f6f883d714ca15e91a4e76c6e174b4bd3d121f2754c652096833032eed7b",
+    "SurfaceImperfections015_1K-JPG_Opacity.jpg": "3ebc93aa0c870c3203a8a63b81d1ec873b0a31001edc8857d2e75515b4ccc5e9",
+    "telemetry.png": "0244aba2a4b4197fcb93c146a20ecae4a74cba3f1cbc97c5ae21419c4a5f5b96"
+  },
+  "geometry": "c16ff662949e2533ba6f3dc3aaa8bbf2377b43bbe7b5271e47a08803b72b0e39",
+  "placement": "f11b07691979fc9dec39c03d3b8aa42cb8c03222b5b4e7f8830b5dee62f4f456",
+  "shading": "75982f8aa5f941bcf2f1b29daed4f98e756fc322a7782ec05bd12fae32563227",
+  "actions": "7d66d3308f903f978bce1fe0b80b75abf16802bd559f98939cc172f63440505d",
+  "fingerprint": "07f21968b03818f0511c67e681342f51fc6ba9fcbe5a1f1f734ff494235193dc",
+  "file_sha256": "1463e8cd3afca3c3cba7571e30ab36215ed38651aa977aba53ed7b99980ad434"
+}

@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.jpg binary
+*.png binary
+*.npz binary
+*.mp3 binary
+# Preserve the input files from which the V14 scene was constructed.
+Meridian/Source/*.py -text
+Meridian/Source/cabin/*.py -text
+Meridian/Source/cabin/*.json -text

@@ -1,0 +1,19 @@
+# Large files are delivered as release assets.
+/Meridian/*.blend
+/Meridian/*.mp4
+/Meridian/Sound/Field/*.wav
+
+# Windows binaries are installed from requirements.txt on a fresh clone.
+/Meridian/Runtime/
+/Meridian/Render/
+/Meridian/frames/
+/Meridian/Review/
+/Meridian/.render.lock
+*.blend[0-9]*
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+Thumbs.db
+.DS_Store
+.env
